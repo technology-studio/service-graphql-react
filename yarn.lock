@@ -7820,6 +7820,13 @@ type-fest@^5.2.0, type-fest@^5.4.4:
   dependencies:
     tagged-tag "^1.0.0"
 
+type-fest@^6.0.3:
+  version "6.0.3"
+  resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-6.0.3.tgz#8003bfdda7d7157f8eb09360ca8bae81ebee0dfa"
+  integrity sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==
+  dependencies:
+    tagged-tag "^1.0.0"
+
 typed-array-buffer@^1.0.3:
   version "1.0.3"
   resolved "https://registry.yarnpkg.com/typed-array-buffer/-/typed-array-buffer-1.0.3.tgz#a72395450a4869ec033fd549371b47af3a2ee536"
